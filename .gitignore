@@ -1,0 +1,14 @@
+# Large data file — download manually from Kaggle (see CLAUDE.md)
+data/international_results.csv
+
+# Claude Code session files
+.claude/
+
+# Python artefacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env

@@ -51,8 +51,9 @@ The notebook runs end-to-end and passes all validation checks. Pipeline:
 
 1. **Elo ratings** — hardcoded for all 48 teams (fallback for teams with sparse match history)
 2. **Poisson GLM** — Sections 3b–3e fit a Maher-style model on historical international results:
-   - Source: `data/international_results.csv` (Kaggle martj42, competitive matches 2015–2025)
-   - Model: `log(λ) = intercept + attack_team + defense_opponent + β_home × home`
+   - Source: `data/international_results.csv` (Kaggle martj42, all matches 2015–2025 involving ≥1 WC team; friendlies weight=0.3)
+   - Model: `log(λ) = intercept + attack_team + defense_opponent + β_home × home`, fitted with `freq_weights` (1.0 competitive, 0.3 friendlies)
+   - Goals capped at 5 per team in training data (reduces leverage of blowouts; Dixon-Coles 1997)
    - All WC matches are neutral → home flag = 0 for all predictions
    - Teams with fewer than 10 appearances in training data fall back to Elo
 3. **`get_lambdas(home_team, away_team)`** — central function; picks GLM or Elo per team automatically
@@ -78,7 +79,7 @@ Predicted Final (GLM path): re-run after downloading `international_results.csv`
 | 3 | Elo ratings — hardcoded dict for all 48 teams |
 | *(after 3)* | GLM defaults cell — initialises `GLM_INTERCEPT=None`, `attack_params={}`, `defense_params={}` |
 | 3b | Load historical match data — reads international_results.csv |
-| 3c | Prepare training data — name normalisation, filter competitive 2015+, long format |
+| 3c | Prepare training data — name normalisation, WC-team filter, score cap at 5, long format with weights |
 | 3d | Fit Poisson GLM — statsmodels, prints pseudo-R² and home advantage |
 | 3e | Extract parameters — attack/defense dicts, GLM vs Elo coverage check |
 | 4 | Model helpers — `get_lambdas()`, `score_grid()`, `modal_score()`, `outcome_probs()`, `predict_ko_winner()` |
