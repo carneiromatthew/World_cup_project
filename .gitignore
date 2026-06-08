@@ -1,6 +1,9 @@
 # Large data file — download manually from Kaggle (see CLAUDE.md)
 data/international_results.csv
 
+# StatsBomb event cache — auto-populated by scripts/extract_statsbomb.py
+data/sb_cache/
+
 # Claude Code session files
 .claude/
 

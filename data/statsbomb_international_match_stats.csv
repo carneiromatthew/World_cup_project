@@ -1,0 +1,513 @@
+competition,season,match_id,match_date,stage,home_team,away_team,home_score,away_score,home_corners,away_corners,total_corners,home_yellow,away_yellow,total_yellow,home_red,away_red,total_red,home_second_yellow,away_second_yellow,has_event_data
+African Cup of Nations,2023,3920384,1/13/2024,Group Stage,Côte d'Ivoire,Guinea-Bissau,2,0,6,2,8,2,1,3,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920386,1/14/2024,Group Stage,Nigeria,Equatorial Guinea,1,1,2,3,5,1,2,3,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920385,1/14/2024,Group Stage,Egypt,Mozambique,2,2,7,2,9,1,3,4,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920387,1/14/2024,Group Stage,Ghana,Cape Verde Islands,1,2,2,5,7,3,3,6,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920389,1/15/2024,Group Stage,Cameroon,Guinea,1,1,5,0,5,2,1,3,0,1,1,0,0,TRUE
+African Cup of Nations,2023,3920390,1/15/2024,Group Stage,Algeria,Angola,1,1,14,2,16,4,1,5,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920388,1/15/2024,Group Stage,Senegal,Gambia,3,0,6,4,10,2,0,2,0,1,1,0,0,TRUE
+African Cup of Nations,2023,3920393,1/16/2024,Group Stage,Tunisia,Namibia,0,1,8,7,15,0,0,0,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920392,1/16/2024,Group Stage,Burkina Faso,Mauritania,1,0,3,4,7,3,2,5,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920391,1/16/2024,Group Stage,Mali,South Africa,2,0,2,3,5,3,2,5,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920395,1/17/2024,Group Stage,Congo DR,Zambia,1,1,7,0,7,1,1,2,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920394,1/17/2024,Group Stage,Morocco,Tanzania,3,0,5,2,7,2,4,6,0,1,1,0,1,TRUE
+African Cup of Nations,2023,3920397,1/18/2024,Group Stage,Equatorial Guinea,Guinea-Bissau,4,2,2,7,9,2,0,2,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920396,1/18/2024,Group Stage,Egypt,Ghana,2,2,3,4,7,0,1,1,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920398,1/18/2024,Group Stage,Côte d'Ivoire,Nigeria,0,1,5,6,11,0,1,1,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920399,1/19/2024,Group Stage,Cape Verde Islands,Mozambique,3,0,1,6,7,1,0,1,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920400,1/19/2024,Group Stage,Senegal,Cameroon,3,1,8,9,17,1,3,4,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920401,1/19/2024,Group Stage,Guinea,Gambia,1,0,7,5,12,2,2,4,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920404,1/20/2024,Group Stage,Tunisia,Mali,1,1,3,4,7,2,0,2,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920403,1/20/2024,Group Stage,Mauritania,Angola,2,3,6,11,17,2,1,3,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920402,1/20/2024,Group Stage,Algeria,Burkina Faso,2,2,4,1,5,2,5,7,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920407,1/21/2024,Group Stage,South Africa,Namibia,4,0,6,2,8,1,0,1,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920405,1/21/2024,Group Stage,Morocco,Congo DR,1,1,3,5,8,3,1,4,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920406,1/21/2024,Group Stage,Zambia,Tanzania,1,1,5,3,8,2,0,2,1,0,1,1,0,TRUE
+African Cup of Nations,2023,3920409,1/22/2024,Group Stage,Guinea-Bissau,Nigeria,0,1,3,2,5,0,3,3,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920408,1/22/2024,Group Stage,Equatorial Guinea,Côte d'Ivoire,4,0,1,11,12,3,2,5,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920410,1/22/2024,Group Stage,Mozambique,Ghana,2,2,6,3,9,4,5,9,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920411,1/22/2024,Group Stage,Cape Verde Islands,Egypt,2,2,4,8,12,1,2,3,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920413,1/23/2024,Group Stage,Gambia,Cameroon,2,3,7,5,12,4,0,4,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920412,1/23/2024,Group Stage,Guinea,Senegal,0,2,0,6,6,2,2,4,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920415,1/23/2024,Group Stage,Mauritania,Algeria,1,0,5,6,11,3,3,6,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920414,1/23/2024,Group Stage,Angola,Burkina Faso,2,0,1,6,7,3,1,4,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920417,1/24/2024,Group Stage,Namibia,Mali,0,0,9,3,12,1,0,1,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920416,1/24/2024,Group Stage,South Africa,Tunisia,0,0,5,6,11,0,0,0,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920419,1/24/2024,Group Stage,Zambia,Morocco,0,1,3,7,10,0,1,1,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3920418,1/24/2024,Group Stage,Tanzania,Congo DR,0,0,1,4,5,0,1,1,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3922237,1/27/2024,Round of 16,Angola,Namibia,3,0,6,3,9,0,2,2,1,1,2,0,1,TRUE
+African Cup of Nations,2023,3922238,1/27/2024,Round of 16,Nigeria,Cameroon,2,0,3,1,4,2,2,4,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3922240,1/28/2024,Round of 16,Egypt,Congo DR,1,1,2,4,6,3,3,6,1,0,1,1,0,TRUE
+African Cup of Nations,2023,3922239,1/28/2024,Round of 16,Equatorial Guinea,Guinea,0,1,2,2,4,0,1,1,1,0,1,0,0,TRUE
+African Cup of Nations,2023,3922242,1/29/2024,Round of 16,Senegal,Côte d'Ivoire,1,1,,,,,,,,,,,,FALSE
+African Cup of Nations,2023,3922241,1/29/2024,Round of 16,Cape Verde Islands,Mauritania,1,0,11,1,12,1,1,2,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3922244,1/30/2024,Round of 16,Mali,Burkina Faso,2,1,1,2,3,1,3,4,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3922243,1/30/2024,Round of 16,Morocco,South Africa,0,2,6,2,8,1,3,4,1,0,1,0,0,TRUE
+African Cup of Nations,2023,3922356,2/2/2024,Quarter-finals,Congo DR,Guinea,3,1,3,4,7,1,2,3,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3922321,2/2/2024,Quarter-finals,Nigeria,Angola,1,0,4,7,11,1,3,4,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3922658,2/3/2024,Quarter-finals,Cape Verde Islands,South Africa,0,0,10,4,14,1,0,1,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3922659,2/3/2024,Quarter-finals,Mali,Côte d'Ivoire,1,2,10,2,12,3,5,8,1,2,3,0,2,TRUE
+African Cup of Nations,2023,3922838,2/7/2024,Semi-finals,Côte d'Ivoire,Congo DR,1,0,6,6,12,0,0,0,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3922837,2/7/2024,Semi-finals,Nigeria,South Africa,1,1,5,4,9,2,0,2,0,1,1,0,0,TRUE
+African Cup of Nations,2023,3923880,2/10/2024,3rd Place Final,South Africa,Congo DR,0,0,2,1,3,0,1,1,0,0,0,0,0,TRUE
+African Cup of Nations,2023,3923881,2/11/2024,Final,Nigeria,Côte d'Ivoire,1,2,4,5,9,2,3,5,0,0,0,0,0,TRUE
+Copa America,2024,3939969,6/21/2024,Group Stage,Argentina,Canada,2,0,7,4,11,2,2,4,0,0,0,0,0,TRUE
+Copa America,2024,3939970,6/22/2024,Group Stage,Peru,Chile,0,0,1,3,4,1,3,4,0,0,0,0,0,TRUE
+Copa America,2024,3939972,6/22/2024,Group Stage,Ecuador,Venezuela,1,2,3,5,8,2,2,4,1,0,1,0,0,TRUE
+Copa America,2024,3939974,6/23/2024,Group Stage,United States,Bolivia,2,0,7,1,8,1,4,5,0,0,0,0,0,TRUE
+Copa America,2024,3939971,6/23/2024,Group Stage,Mexico,Jamaica,1,0,7,6,13,0,0,0,0,0,0,0,0,TRUE
+Copa America,2024,3939975,6/24/2024,Group Stage,Colombia,Paraguay,2,1,3,3,6,1,2,3,0,0,0,0,0,TRUE
+Copa America,2024,3939973,6/24/2024,Group Stage,Uruguay,Panama,3,1,9,3,12,0,1,1,0,0,0,0,0,TRUE
+Copa America,2024,3939978,6/25/2024,Group Stage,Peru,Canada,0,1,2,1,3,0,1,1,1,0,1,0,0,TRUE
+Copa America,2024,3939976,6/25/2024,Group Stage,Brazil,Costa Rica,0,0,,,,,,,,,,,,FALSE
+Copa America,2024,3939980,6/26/2024,Group Stage,Ecuador,Jamaica,3,1,7,8,15,0,4,4,0,0,0,0,0,TRUE
+Copa America,2024,3939977,6/26/2024,Group Stage,Chile,Argentina,0,1,0,11,11,2,0,2,0,0,0,0,0,TRUE
+Copa America,2024,3939979,6/27/2024,Group Stage,Venezuela,Mexico,1,0,2,7,9,2,2,4,0,0,0,0,0,TRUE
+Copa America,2024,3939981,6/27/2024,Group Stage,Panama,United States,2,1,3,0,3,3,2,5,1,1,2,0,0,TRUE
+Copa America,2024,3939982,6/28/2024,Group Stage,Uruguay,Bolivia,5,0,4,3,7,0,1,1,0,0,0,0,0,TRUE
+Copa America,2024,3939984,6/28/2024,Group Stage,Colombia,Costa Rica,3,0,4,2,6,2,1,3,0,0,0,0,0,TRUE
+Copa America,2024,3939983,6/29/2024,Group Stage,Paraguay,Brazil,1,4,4,6,10,2,3,5,1,0,1,0,0,TRUE
+Copa America,2024,3939986,6/30/2024,Group Stage,Argentina,Peru,2,0,6,3,9,1,5,6,0,0,0,0,0,TRUE
+Copa America,2024,3939985,6/30/2024,Group Stage,Canada,Chile,0,0,8,4,12,5,1,6,0,1,1,0,1,TRUE
+Copa America,2024,3939987,7/1/2024,Group Stage,Jamaica,Venezuela,0,3,6,9,15,1,1,2,0,0,0,0,0,TRUE
+Copa America,2024,3939988,7/1/2024,Group Stage,Mexico,Ecuador,0,0,5,2,7,5,2,7,0,0,0,0,0,TRUE
+Copa America,2024,3939990,7/2/2024,Group Stage,United States,Uruguay,0,1,2,3,5,2,1,3,0,0,0,0,0,TRUE
+Copa America,2024,3939989,7/2/2024,Group Stage,Bolivia,Panama,1,3,2,1,3,2,1,3,0,0,0,0,0,TRUE
+Copa America,2024,3939991,7/3/2024,Group Stage,Brazil,Colombia,1,1,6,5,11,3,2,5,0,0,0,0,0,TRUE
+Copa America,2024,3939992,7/3/2024,Group Stage,Costa Rica,Paraguay,2,1,1,6,7,3,3,6,0,0,0,0,0,TRUE
+Copa America,2024,3942228,7/5/2024,Quarter-finals,Argentina,Ecuador,1,1,2,5,7,2,2,4,0,0,0,0,0,TRUE
+Copa America,2024,3942416,7/6/2024,Quarter-finals,Colombia,Panama,5,0,4,2,6,1,3,4,0,0,0,0,0,TRUE
+Copa America,2024,3942229,7/6/2024,Quarter-finals,Venezuela,Canada,1,1,7,3,10,1,2,3,0,0,0,0,0,TRUE
+Copa America,2024,3942415,7/7/2024,Quarter-finals,Uruguay,Brazil,0,0,6,2,8,2,2,4,1,0,1,0,0,TRUE
+Copa America,2024,3942785,7/10/2024,Semi-finals,Argentina,Canada,2,0,2,2,4,1,3,4,0,0,0,0,0,TRUE
+Copa America,2024,3942852,7/11/2024,Semi-finals,Uruguay,Colombia,0,1,4,3,7,3,4,7,0,1,1,0,1,TRUE
+Copa America,2024,3943076,7/14/2024,3rd Place Final,Canada,Uruguay,2,2,7,6,13,4,2,6,0,0,0,0,0,TRUE
+Copa America,2024,3943077,7/15/2024,Final,Argentina,Colombia,1,0,4,7,11,2,2,4,0,0,0,0,0,TRUE
+FIFA U20 World Cup,1979,3888787,9/7/1979,Final,Argentina U20,Soviet Union U20,3,1,8,2,10,0,0,0,0,0,0,0,0,TRUE
+FIFA World Cup,1958,3888704,6/24/1958,Semi-finals,Brazil,France,5,2,8,5,13,0,0,0,0,0,0,0,0,TRUE
+FIFA World Cup,1958,3888705,6/29/1958,Final,Brazil,Sweden,5,2,13,8,21,0,0,0,0,0,0,0,0,TRUE
+FIFA World Cup,1962,3888854,5/30/1962,Group Stage,Brazil,Mexico,2,0,7,2,9,0,1,1,0,0,0,0,0,TRUE
+FIFA World Cup,1970,3888699,6/3/1970,Group Stage,Brazil,Czechoslovakia,4,1,3,6,9,2,1,3,0,0,0,0,0,TRUE
+FIFA World Cup,1970,3888700,6/7/1970,Group Stage,Brazil,England,1,0,6,4,10,0,1,1,0,0,0,0,0,TRUE
+FIFA World Cup,1970,3889217,6/9/1970,Group Stage,Brazil,Romania,3,2,8,4,12,0,2,2,0,0,0,0,0,TRUE
+FIFA World Cup,1970,3889218,6/14/1970,Quarter-finals,Brazil,Peru,4,2,8,6,14,0,0,0,0,0,0,0,0,TRUE
+FIFA World Cup,1970,3888701,6/17/1970,Semi-finals,Brazil,Uruguay,3,1,5,2,7,1,3,4,0,0,0,0,0,TRUE
+FIFA World Cup,1970,3888702,6/21/1970,Final,Brazil,Italy,4,1,4,6,10,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,1974,3888716,6/19/1974,1st Group Stage,Netherlands,Sweden,0,0,5,2,7,1,4,5,0,0,0,0,0,TRUE
+FIFA World Cup,1974,3750180,6/22/1974,1st Group Stage,German DR,Germany,1,0,3,10,13,3,0,3,0,0,0,0,0,TRUE
+FIFA World Cup,1974,3888717,6/26/1974,1st Group Stage,Netherlands,Argentina,4,0,5,1,6,2,1,3,0,0,0,0,0,TRUE
+FIFA World Cup,1974,3888718,6/30/1974,1st Group Stage,German DR,Netherlands,0,2,4,6,10,0,0,0,0,0,0,0,0,TRUE
+FIFA World Cup,1974,3888719,7/3/1974,1st Group Stage,Netherlands,Brazil,2,0,3,1,4,2,3,5,0,1,1,0,0,TRUE
+FIFA World Cup,1974,3888720,7/7/1974,Final,Netherlands,Germany,1,2,10,10,20,3,1,4,0,0,0,0,0,TRUE
+FIFA World Cup,1986,3750191,6/22/1986,Quarter-finals,Argentina,England,2,1,4,6,10,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,1986,3889148,6/25/1986,Semi-finals,Argentina,Belgium,2,0,6,5,11,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,1986,3889149,6/29/1986,Semi-finals,Argentina,Germany,3,2,8,6,14,4,2,6,0,0,0,0,0,TRUE
+FIFA World Cup,1990,3793185,6/24/1990,Round of 16,Brazil,Argentina,0,1,11,4,15,2,3,5,1,0,1,0,0,TRUE
+FIFA World Cup,2018,7525,6/14/2018,Group Stage,Russia,Saudi Arabia,5,0,6,2,8,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7578,6/15/2018,Group Stage,Egypt,Uruguay,0,1,0,5,5,1,0,1,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7576,6/15/2018,Group Stage,Portugal,Spain,3,3,3,5,8,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7577,6/15/2018,Group Stage,Morocco,Iran,0,1,5,2,7,1,3,4,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7531,6/16/2018,Group Stage,Argentina,Iceland,1,1,10,2,12,0,0,0,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7529,6/16/2018,Group Stage,Croatia,Nigeria,2,0,6,4,10,2,1,3,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7530,6/16/2018,Group Stage,France,Australia,2,1,5,1,6,1,3,4,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7532,6/16/2018,Group Stage,Peru,Denmark,0,1,3,7,10,1,2,3,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7534,6/17/2018,Group Stage,Germany,Mexico,0,1,6,1,7,2,2,4,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7535,6/17/2018,Group Stage,Costa Rica,Serbia,0,1,5,4,9,2,2,4,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7533,6/17/2018,Group Stage,Brazil,Switzerland,1,1,7,2,9,1,2,3,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7538,6/18/2018,Group Stage,Sweden,South Korea,1,0,6,5,11,1,2,3,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7536,6/18/2018,Group Stage,Belgium,Panama,3,0,9,3,12,3,5,8,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7537,6/18/2018,Group Stage,Tunisia,England,1,2,2,7,9,0,1,1,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7539,6/19/2018,Group Stage,Poland,Senegal,1,2,3,3,6,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7540,6/19/2018,Group Stage,Russia,Egypt,3,1,7,4,11,2,1,3,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7541,6/19/2018,Group Stage,Colombia,Japan,1,2,3,6,9,2,0,2,1,0,1,0,0,TRUE
+FIFA World Cup,2018,7543,6/20/2018,Group Stage,Iran,Spain,0,1,2,6,8,2,0,2,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7544,6/20/2018,Group Stage,Uruguay,Saudi Arabia,1,0,3,2,5,0,0,0,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7542,6/20/2018,Group Stage,Portugal,Morocco,1,0,5,7,12,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7546,6/21/2018,Group Stage,France,Peru,1,0,5,2,7,2,2,4,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7545,6/21/2018,Group Stage,Argentina,Croatia,0,3,5,2,7,4,4,8,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7547,6/21/2018,Group Stage,Denmark,Australia,1,1,3,5,8,2,0,2,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7550,6/22/2018,Group Stage,Serbia,Switzerland,1,2,3,7,10,4,1,5,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7548,6/22/2018,Group Stage,Brazil,Costa Rica,2,0,10,1,11,2,1,3,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7549,6/22/2018,Group Stage,Nigeria,Iceland,2,0,6,5,11,1,0,1,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7553,6/23/2018,Group Stage,South Korea,Mexico,1,2,7,4,11,3,0,3,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7551,6/23/2018,Group Stage,Germany,Sweden,2,1,5,3,8,1,2,3,1,0,1,1,0,TRUE
+FIFA World Cup,2018,7552,6/23/2018,Group Stage,Belgium,Tunisia,5,2,3,2,5,0,1,1,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7554,6/24/2018,Group Stage,England,Panama,6,1,3,2,5,1,3,4,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7555,6/24/2018,Group Stage,Poland,Colombia,0,3,7,5,12,2,0,2,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7556,6/24/2018,Group Stage,Japan,Senegal,2,2,2,5,7,2,3,5,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7557,6/25/2018,Group Stage,Iran,Portugal,1,1,0,5,5,1,2,3,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7558,6/25/2018,Group Stage,Uruguay,Russia,3,0,4,2,6,1,1,2,0,1,1,0,1,TRUE
+FIFA World Cup,2018,7560,6/25/2018,Group Stage,Spain,Morocco,2,2,7,1,8,0,6,6,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7559,6/25/2018,Group Stage,Saudi Arabia,Egypt,2,1,,,,,,,,,,,,FALSE
+FIFA World Cup,2018,7561,6/26/2018,Group Stage,Iceland,Croatia,1,2,10,5,15,3,1,4,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7562,6/26/2018,Group Stage,Australia,Peru,0,2,8,3,11,3,2,5,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7564,6/26/2018,Group Stage,Nigeria,Argentina,1,2,3,5,8,2,3,5,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7563,6/26/2018,Group Stage,Denmark,France,0,0,4,2,6,1,0,1,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7565,6/27/2018,Group Stage,Serbia,Brazil,0,2,5,8,13,3,0,3,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7568,6/27/2018,Group Stage,Switzerland,Costa Rica,2,2,6,3,9,2,2,4,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7566,6/27/2018,Group Stage,Mexico,Sweden,0,3,7,3,10,3,2,5,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7567,6/27/2018,Group Stage,South Korea,Germany,2,0,,,,,,,,,,,,FALSE
+FIFA World Cup,2018,7569,6/28/2018,Group Stage,Panama,Tunisia,1,2,0,6,6,1,3,4,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7572,6/28/2018,Group Stage,Japan,Poland,0,1,5,7,12,1,0,1,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7570,6/28/2018,Group Stage,England,Belgium,0,1,7,2,9,0,2,2,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7571,6/28/2018,Group Stage,Senegal,Colombia,0,1,1,3,4,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7580,6/30/2018,Round of 16,France,Argentina,4,3,0,4,4,2,4,6,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7579,6/30/2018,Round of 16,Uruguay,Portugal,2,1,2,9,11,0,1,1,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7581,7/1/2018,Round of 16,Croatia,Denmark,1,1,5,4,9,0,1,1,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7582,7/1/2018,Round of 16,Spain,Russia,1,1,6,5,11,1,2,3,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7584,7/2/2018,Round of 16,Belgium,Japan,3,2,8,4,12,0,1,1,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7583,7/2/2018,Round of 16,Brazil,Mexico,2,0,8,7,15,2,4,6,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7585,7/3/2018,Round of 16,Colombia,England,1,1,2,7,9,6,2,8,0,0,0,0,0,TRUE
+FIFA World Cup,2018,7586,7/3/2018,Round of 16,Sweden,Switzerland,1,0,3,11,14,1,2,3,0,1,1,0,0,TRUE
+FIFA World Cup,2018,8650,7/6/2018,Quarter-finals,Brazil,Belgium,1,2,8,4,12,2,2,4,0,0,0,0,0,TRUE
+FIFA World Cup,2018,8649,7/6/2018,Quarter-finals,Uruguay,France,0,2,4,3,7,2,2,4,0,0,0,0,0,TRUE
+FIFA World Cup,2018,8651,7/7/2018,Quarter-finals,Sweden,England,0,2,1,6,7,2,1,3,0,0,0,0,0,TRUE
+FIFA World Cup,2018,8652,7/7/2018,Quarter-finals,Russia,Croatia,2,2,6,8,14,1,4,5,0,0,0,0,0,TRUE
+FIFA World Cup,2018,8655,7/10/2018,Semi-finals,France,Belgium,1,0,4,5,9,2,3,5,0,0,0,0,0,TRUE
+FIFA World Cup,2018,8656,7/11/2018,Semi-finals,Croatia,England,2,1,8,4,12,2,1,3,0,0,0,0,0,TRUE
+FIFA World Cup,2018,8657,7/14/2018,3rd Place Final,Belgium,England,2,0,4,5,9,1,2,3,0,0,0,0,0,TRUE
+FIFA World Cup,2018,8658,7/15/2018,Final,France,Croatia,4,2,2,6,8,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857286,11/20/2022,Group Stage,Qatar,Ecuador,0,2,1,3,4,4,2,6,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857271,11/21/2022,Group Stage,England,Iran,6,2,8,0,8,0,2,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857285,11/21/2022,Group Stage,Senegal,Netherlands,0,2,6,7,13,2,1,3,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857282,11/21/2022,Group Stage,United States,Wales,1,1,5,3,8,4,2,6,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857254,11/22/2022,Group Stage,Denmark,Tunisia,0,0,11,9,20,2,1,3,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857265,11/22/2022,Group Stage,Mexico,Poland,0,0,6,5,11,2,1,3,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857300,11/22/2022,Group Stage,Argentina,Saudi Arabia,1,2,9,2,11,0,6,6,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857279,11/22/2022,Group Stage,France,Australia,4,1,8,1,9,0,3,3,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857277,11/23/2022,Group Stage,Morocco,Croatia,0,0,0,5,5,1,0,1,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857284,11/23/2022,Group Stage,Germany,Japan,1,2,6,6,12,0,0,0,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857268,11/23/2022,Group Stage,Belgium,Canada,1,0,4,4,8,3,2,5,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857291,11/23/2022,Group Stage,Spain,Costa Rica,7,0,5,0,5,0,2,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857290,11/24/2022,Group Stage,Switzerland,Cameroon,1,0,11,5,16,2,1,3,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857298,11/24/2022,Group Stage,Portugal,Ghana,3,2,3,3,6,2,4,6,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857258,11/24/2022,Group Stage,Brazil,Serbia,2,0,5,4,9,0,3,3,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857287,11/24/2022,Group Stage,Uruguay,South Korea,0,0,4,3,7,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857274,11/25/2022,Group Stage,Netherlands,Ecuador,1,1,2,5,7,0,1,1,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857272,11/25/2022,Group Stage,England,United States,0,0,3,7,10,0,0,0,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857273,11/25/2022,Group Stage,Wales,Iran,0,2,2,7,9,1,2,3,1,0,1,0,0,TRUE
+FIFA World Cup,2022,3857301,11/25/2022,Group Stage,Qatar,Senegal,1,3,6,6,12,3,3,6,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857297,11/26/2022,Group Stage,Poland,Saudi Arabia,2,0,4,5,9,3,2,5,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857266,11/26/2022,Group Stage,France,Denmark,2,1,6,4,10,1,2,3,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857288,11/26/2022,Group Stage,Tunisia,Australia,0,1,,,,,,,,,,,,FALSE
+FIFA World Cup,2022,3857289,11/26/2022,Group Stage,Argentina,Mexico,2,0,4,2,6,1,4,5,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857295,11/27/2022,Group Stage,Japan,Costa Rica,0,1,5,0,5,3,3,6,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857263,11/27/2022,Group Stage,Spain,Germany,1,1,6,5,11,1,3,4,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857283,11/27/2022,Group Stage,Belgium,Morocco,0,2,9,1,10,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857281,11/27/2022,Group Stage,Croatia,Canada,4,1,5,2,7,2,2,4,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857269,11/28/2022,Group Stage,Brazil,Switzerland,1,0,8,3,11,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857270,11/28/2022,Group Stage,Portugal,Uruguay,2,0,6,2,8,3,2,5,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857259,11/28/2022,Group Stage,Cameroon,Serbia,3,3,4,3,7,2,2,4,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857299,11/28/2022,Group Stage,South Korea,Ghana,2,3,12,5,17,2,2,4,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857278,11/29/2022,Group Stage,Iran,United States,0,1,1,5,6,3,1,4,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857261,11/29/2022,Group Stage,Wales,England,0,3,1,6,7,2,0,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857294,11/29/2022,Group Stage,Netherlands,Qatar,2,0,4,2,6,1,0,1,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857267,11/29/2022,Group Stage,Ecuador,Senegal,1,2,3,6,9,0,1,1,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857275,11/30/2022,Group Stage,Tunisia,France,1,0,7,8,15,1,0,1,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857257,11/30/2022,Group Stage,Australia,Denmark,1,0,2,6,8,2,1,3,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857260,11/30/2022,Group Stage,Saudi Arabia,Mexico,1,2,1,8,9,6,1,7,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857264,11/30/2022,Group Stage,Poland,Argentina,0,2,1,8,9,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857276,12/1/2022,Group Stage,Canada,Morocco,1,2,6,2,8,4,0,4,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857296,12/1/2022,Group Stage,Croatia,Belgium,0,0,2,4,6,0,1,1,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857255,12/1/2022,Group Stage,Japan,Spain,2,1,0,2,2,3,0,3,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857292,12/1/2022,Group Stage,Costa Rica,Germany,2,4,1,14,15,1,0,1,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857256,12/2/2022,Group Stage,Serbia,Switzerland,2,3,2,0,2,7,4,11,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857293,12/2/2022,Group Stage,Ghana,Uruguay,0,2,5,2,7,2,5,7,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3857280,12/2/2022,Group Stage,Cameroon,Brazil,1,0,3,11,14,4,2,6,1,0,1,1,0,TRUE
+FIFA World Cup,2022,3857262,12/2/2022,Group Stage,South Korea,Portugal,2,1,5,4,9,2,0,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869151,12/3/2022,Round of 16,Argentina,Australia,2,1,1,3,4,0,2,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869117,12/3/2022,Round of 16,Netherlands,United States,3,1,4,5,9,2,0,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869118,12/4/2022,Round of 16,England,Senegal,3,0,3,3,6,0,1,1,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869152,12/4/2022,Round of 16,France,Poland,3,1,7,1,8,1,2,3,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869219,12/5/2022,Round of 16,Japan,Croatia,1,1,8,5,13,0,2,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869253,12/5/2022,Round of 16,Brazil,South Korea,4,1,5,4,9,0,1,1,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869254,12/6/2022,Round of 16,Portugal,Switzerland,6,1,6,6,12,0,2,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869220,12/6/2022,Round of 16,Morocco,Spain,0,0,0,8,8,1,1,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869321,12/9/2022,Quarter-finals,Netherlands,Argentina,2,2,2,8,10,7,8,15,1,0,1,1,0,TRUE
+FIFA World Cup,2022,3869420,12/9/2022,Quarter-finals,Croatia,Brazil,1,1,3,7,10,2,3,5,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869486,12/10/2022,Quarter-finals,Morocco,Portugal,1,0,3,9,12,2,1,3,1,0,1,1,0,TRUE
+FIFA World Cup,2022,3869354,12/10/2022,Quarter-finals,England,France,1,2,5,2,7,1,3,4,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869519,12/13/2022,Semi-finals,Argentina,Croatia,3,0,2,4,6,2,2,4,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869552,12/14/2022,Semi-finals,France,Morocco,2,0,2,3,5,0,1,1,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869684,12/17/2022,3rd Place Final,Croatia,Morocco,2,1,6,3,9,0,2,2,0,0,0,0,0,TRUE
+FIFA World Cup,2022,3869685,12/18/2022,Final,Argentina,France,3,3,6,5,11,5,3,8,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788741,6/11/2021,Group Stage,Turkey,Italy,0,3,2,8,10,2,0,2,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788742,6/12/2021,Group Stage,Denmark,Finland,0,1,9,0,9,0,2,2,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788743,6/12/2021,Group Stage,Belgium,Russia,3,0,2,4,6,0,0,0,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788744,6/12/2021,Group Stage,Wales,Switzerland,1,1,4,12,16,1,2,3,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788747,6/13/2021,Group Stage,Austria,North Macedonia,3,1,4,0,4,1,2,3,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788745,6/13/2021,Group Stage,England,Croatia,1,0,1,1,2,1,3,4,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788746,6/13/2021,Group Stage,Netherlands,Ukraine,3,2,5,1,6,0,1,1,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788749,6/14/2021,Group Stage,Poland,Slovakia,1,2,5,2,7,1,1,2,1,0,1,1,0,TRUE
+UEFA Euro,2020,3788750,6/14/2021,Group Stage,Spain,Sweden,0,0,6,1,7,0,1,1,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788748,6/14/2021,Group Stage,Scotland,Czech Republic,0,2,6,6,12,0,0,0,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788751,6/15/2021,Group Stage,France,Germany,1,0,3,5,8,0,1,1,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788752,6/15/2021,Group Stage,Hungary,Portugal,0,3,0,6,6,2,1,3,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788755,6/16/2021,Group Stage,Turkey,Wales,0,2,10,7,17,2,2,4,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788754,6/16/2021,Group Stage,Italy,Switzerland,3,0,3,2,5,0,2,2,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788753,6/16/2021,Group Stage,Finland,Russia,0,1,1,4,5,2,3,5,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788758,6/17/2021,Group Stage,Ukraine,North Macedonia,2,1,5,5,10,1,2,3,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788757,6/17/2021,Group Stage,Denmark,Belgium,1,2,2,4,6,3,1,4,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788756,6/17/2021,Group Stage,Netherlands,Austria,2,0,2,5,7,1,2,3,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788761,6/18/2021,Group Stage,Sweden,Slovakia,1,0,7,6,13,1,3,4,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788760,6/18/2021,Group Stage,Croatia,Czech Republic,1,1,4,4,8,1,3,4,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788759,6/18/2021,Group Stage,England,Scotland,0,0,6,5,11,0,2,2,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788763,6/19/2021,Group Stage,Hungary,France,1,1,1,3,4,1,1,2,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788764,6/19/2021,Group Stage,Portugal,Germany,2,4,6,3,9,0,2,2,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788762,6/19/2021,Group Stage,Spain,Poland,1,1,7,1,8,2,4,6,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788765,6/20/2021,Group Stage,Switzerland,Turkey,3,1,8,8,16,1,3,4,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788766,6/20/2021,Group Stage,Italy,Wales,1,0,7,1,8,1,2,3,0,1,1,0,0,TRUE
+UEFA Euro,2020,3788769,6/21/2021,Group Stage,Russia,Denmark,1,4,1,7,8,2,1,3,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788770,6/21/2021,Group Stage,North Macedonia,Netherlands,0,3,5,7,12,4,0,4,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788768,6/21/2021,Group Stage,Finland,Belgium,0,2,0,5,5,0,0,0,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788767,6/21/2021,Group Stage,Ukraine,Austria,0,1,4,9,13,0,0,0,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788771,6/22/2021,Group Stage,Croatia,Scotland,3,1,5,7,12,1,1,2,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788772,6/22/2021,Group Stage,Czech Republic,England,0,1,4,6,10,1,0,1,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788773,6/23/2021,Group Stage,Portugal,France,2,2,0,1,1,0,4,4,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788774,6/23/2021,Group Stage,Germany,Hungary,2,2,6,1,7,2,3,5,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788775,6/23/2021,Group Stage,Slovakia,Spain,0,5,0,7,7,2,2,4,0,0,0,0,0,TRUE
+UEFA Euro,2020,3788776,6/23/2021,Group Stage,Sweden,Poland,3,2,6,10,16,1,2,3,0,0,0,0,0,TRUE
+UEFA Euro,2020,3794685,6/26/2021,Round of 16,Italy,Austria,2,1,4,3,7,2,3,5,0,0,0,0,0,TRUE
+UEFA Euro,2020,3794689,6/26/2021,Round of 16,Wales,Denmark,0,4,1,9,10,4,0,4,1,0,1,0,0,TRUE
+UEFA Euro,2020,3794687,6/27/2021,Round of 16,Belgium,Portugal,1,0,0,3,3,2,3,5,0,0,0,0,0,TRUE
+UEFA Euro,2020,3794690,6/27/2021,Round of 16,Netherlands,Czech Republic,0,2,6,5,11,2,1,3,1,0,1,0,0,TRUE
+UEFA Euro,2020,3794686,6/28/2021,Round of 16,Croatia,Spain,3,5,1,8,9,2,0,2,0,0,0,0,0,TRUE
+UEFA Euro,2020,3794691,6/28/2021,Round of 16,France,Switzerland,3,3,8,5,13,3,4,7,0,0,0,0,0,TRUE
+UEFA Euro,2020,3794692,6/29/2021,Round of 16,Sweden,Ukraine,1,2,6,2,8,2,2,4,1,0,1,0,0,TRUE
+UEFA Euro,2020,3794688,6/29/2021,Round of 16,England,Germany,2,0,3,3,6,3,2,5,0,0,0,0,0,TRUE
+UEFA Euro,2020,3795108,7/2/2021,Quarter-finals,Switzerland,Spain,1,1,9,13,22,2,1,3,1,0,1,0,0,TRUE
+UEFA Euro,2020,3795107,7/2/2021,Quarter-finals,Belgium,Italy,1,2,9,5,14,1,2,3,0,0,0,0,0,TRUE
+UEFA Euro,2020,3795187,7/3/2021,Quarter-finals,Ukraine,England,0,4,3,2,5,0,0,0,0,0,0,0,0,TRUE
+UEFA Euro,2020,3795109,7/3/2021,Quarter-finals,Czech Republic,Denmark,1,2,9,7,16,2,0,2,0,0,0,0,0,TRUE
+UEFA Euro,2020,3795220,7/6/2021,Semi-finals,Italy,Spain,1,1,1,6,7,2,1,3,0,0,0,0,0,TRUE
+UEFA Euro,2020,3795221,7/7/2021,Semi-finals,England,Denmark,2,1,6,5,11,1,1,2,0,0,0,0,0,TRUE
+UEFA Euro,2020,3795506,7/11/2021,Final,Italy,England,1,1,3,5,8,5,1,6,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930158,6/14/2024,Group Stage,Germany,Scotland,5,1,5,0,5,2,1,3,0,1,1,0,0,TRUE
+UEFA Euro,2024,3930159,6/15/2024,Group Stage,Hungary,Switzerland,1,3,2,6,8,2,2,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930160,6/15/2024,Group Stage,Spain,Croatia,3,0,5,0,5,1,0,1,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930161,6/15/2024,Group Stage,Italy,Albania,2,1,5,3,8,2,2,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930163,6/16/2024,Group Stage,Serbia,England,0,1,2,1,3,2,0,2,0,0,0,0,0,TRUE
+UEFA Euro,2024,3938637,6/16/2024,Group Stage,Poland,Netherlands,1,2,3,6,9,0,1,1,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930162,6/16/2024,Group Stage,Slovenia,Denmark,1,1,,,,,,,,,,,,FALSE
+UEFA Euro,2024,3938638,6/17/2024,Group Stage,Romania,Ukraine,3,0,,,,,,,,,,,,FALSE
+UEFA Euro,2024,3930165,6/17/2024,Group Stage,Austria,France,0,1,6,2,8,5,2,7,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930164,6/17/2024,Group Stage,Belgium,Slovakia,0,1,5,7,12,3,1,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930166,6/18/2024,Group Stage,Portugal,Czech Republic,2,1,13,0,13,2,1,3,0,0,0,0,0,TRUE
+UEFA Euro,2024,3938639,6/18/2024,Group Stage,Turkey,Georgia,3,1,5,5,10,2,1,3,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930169,6/19/2024,Group Stage,Scotland,Switzerland,1,1,5,8,13,3,2,5,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930167,6/19/2024,Group Stage,Croatia,Albania,2,2,3,1,4,1,3,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930168,6/19/2024,Group Stage,Germany,Hungary,2,0,11,7,18,2,2,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930170,6/20/2024,Group Stage,Slovenia,Serbia,1,1,4,9,13,2,4,6,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930171,6/20/2024,Group Stage,Denmark,England,1,1,4,2,6,3,1,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930172,6/20/2024,Group Stage,Spain,Italy,1,0,5,2,7,3,2,5,0,0,0,0,0,TRUE
+UEFA Euro,2024,3938641,6/21/2024,Group Stage,Poland,Austria,1,3,4,3,7,4,2,6,0,0,0,0,0,TRUE
+UEFA Euro,2024,3938640,6/21/2024,Group Stage,Slovakia,Ukraine,1,2,4,4,8,0,1,1,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930173,6/21/2024,Group Stage,Netherlands,France,0,0,3,6,9,1,0,1,0,0,0,0,0,TRUE
+UEFA Euro,2024,3938642,6/22/2024,Group Stage,Georgia,Czech Republic,1,1,5,11,16,4,5,9,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930174,6/22/2024,Group Stage,Turkey,Portugal,0,3,9,1,10,3,2,5,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930175,6/22/2024,Group Stage,Belgium,Romania,2,0,7,7,14,1,2,3,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930176,6/23/2024,Group Stage,Switzerland,Germany,1,1,2,9,11,3,1,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930177,6/23/2024,Group Stage,Scotland,Hungary,0,1,2,6,8,1,5,6,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930178,6/24/2024,Group Stage,Croatia,Italy,1,1,2,11,13,6,2,8,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930179,6/24/2024,Group Stage,Albania,Spain,0,1,2,7,9,2,1,3,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930181,6/25/2024,Group Stage,England,Slovenia,0,0,6,0,6,3,2,5,0,0,0,0,0,TRUE
+UEFA Euro,2024,3938643,6/25/2024,Group Stage,France,Poland,1,1,11,3,14,1,3,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930180,6/25/2024,Group Stage,Netherlands,Austria,2,3,5,2,7,0,3,3,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930182,6/25/2024,Group Stage,Denmark,Serbia,0,0,8,2,10,2,2,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3938644,6/26/2024,Group Stage,Georgia,Portugal,2,0,1,11,12,1,3,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3938645,6/26/2024,Group Stage,Ukraine,Belgium,0,0,2,7,9,1,1,2,0,0,0,0,0,TRUE
+UEFA Euro,2024,3930184,6/26/2024,Group Stage,Czech Republic,Turkey,1,2,3,7,10,6,11,17,2,0,2,1,0,TRUE
+UEFA Euro,2024,3930183,6/26/2024,Group Stage,Slovakia,Romania,1,1,5,1,6,1,3,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3940983,6/29/2024,Round of 16,Germany,Denmark,2,0,6,6,12,0,2,2,0,0,0,0,0,TRUE
+UEFA Euro,2024,3940878,6/29/2024,Round of 16,Switzerland,Italy,2,0,4,6,10,0,3,3,0,0,0,0,0,TRUE
+UEFA Euro,2024,3941018,6/30/2024,Round of 16,Spain,Georgia,4,1,13,3,16,1,1,2,0,0,0,0,0,TRUE
+UEFA Euro,2024,3941017,6/30/2024,Round of 16,England,Slovakia,2,1,9,1,10,3,6,9,0,0,0,0,0,TRUE
+UEFA Euro,2024,3941019,7/1/2024,Round of 16,France,Belgium,1,0,5,2,7,3,2,5,0,0,0,0,0,TRUE
+UEFA Euro,2024,3941020,7/1/2024,Round of 16,Portugal,Slovenia,0,0,11,4,15,1,5,6,0,0,0,0,0,TRUE
+UEFA Euro,2024,3941022,7/2/2024,Round of 16,Austria,Turkey,1,2,10,4,14,2,2,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3941021,7/2/2024,Round of 16,Romania,Netherlands,0,3,4,12,16,2,2,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3942349,7/5/2024,Quarter-finals,Portugal,France,0,0,11,4,15,1,1,2,0,0,0,0,0,TRUE
+UEFA Euro,2024,3942226,7/5/2024,Quarter-finals,Spain,Germany,2,1,1,5,6,6,8,14,1,0,1,1,0,TRUE
+UEFA Euro,2024,3942227,7/6/2024,Quarter-finals,England,Switzerland,1,1,4,2,6,1,2,3,0,0,0,0,0,TRUE
+UEFA Euro,2024,3942382,7/6/2024,Quarter-finals,Netherlands,Turkey,2,1,3,7,10,4,1,5,0,1,1,0,0,TRUE
+UEFA Euro,2024,3942752,7/9/2024,Semi-finals,Spain,France,2,1,4,6,10,2,2,4,0,0,0,0,0,TRUE
+UEFA Euro,2024,3942819,7/10/2024,Semi-finals,Netherlands,England,1,2,3,0,3,3,3,6,0,0,0,0,0,TRUE
+UEFA Euro,2024,3943043,7/14/2024,Final,Spain,England,2,1,10,2,12,1,3,4,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835319,7/6/2022,Group Stage,England Women's,Austria Women's,1,0,5,4,9,0,0,0,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835320,7/7/2022,Group Stage,Norway Women's,Northern Ireland W,4,1,9,1,10,0,1,1,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835321,7/8/2022,Group Stage,Spain Women's,WNT Finland,4,1,17,0,17,1,1,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835322,7/8/2022,Group Stage,Germany Women's,Denmark Women's,4,0,7,4,11,3,2,5,0,1,1,0,1,TRUE
+UEFA Women's Euro,2022,3835324,7/9/2022,Group Stage,Netherlands Women's,Sweden Women's,1,1,3,6,9,0,0,0,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835323,7/9/2022,Group Stage,Portugal Women's,Switzerland Women's,2,2,9,2,11,0,3,3,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835326,7/10/2022,Group Stage,Belgium Women's,Iceland Women's,1,1,2,10,12,2,0,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835325,7/10/2022,Group Stage,France Women's,Italy Women's,5,1,3,7,10,0,3,3,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835327,7/11/2022,Group Stage,England Women's,Norway Women's,8,0,2,3,5,0,3,3,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835328,7/11/2022,Group Stage,Austria Women's,Northern Ireland W,2,0,6,3,9,0,0,0,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835330,7/12/2022,Group Stage,Germany Women's,Spain Women's,2,0,4,6,10,2,0,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835329,7/12/2022,Group Stage,Denmark Women's,WNT Finland,1,0,6,1,7,1,0,1,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835331,7/13/2022,Group Stage,Sweden Women's,Switzerland Women's,2,1,3,2,5,0,0,0,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835332,7/13/2022,Group Stage,Netherlands Women's,Portugal Women's,3,2,7,4,11,4,3,7,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835334,7/14/2022,Group Stage,Italy Women's,Iceland Women's,1,1,6,1,7,1,0,1,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835333,7/14/2022,Group Stage,France Women's,Belgium Women's,2,1,11,1,12,0,2,2,0,1,1,0,1,TRUE
+UEFA Women's Euro,2022,3835336,7/15/2022,Group Stage,Austria Women's,Norway Women's,1,0,6,5,11,2,0,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835335,7/15/2022,Group Stage,Northern Ireland W,England Women's,0,5,0,9,9,0,0,0,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835337,7/16/2022,Group Stage,Denmark Women's,Spain Women's,0,1,2,9,11,1,1,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835338,7/16/2022,Group Stage,WNT Finland,Germany Women's,0,3,0,13,13,1,0,1,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835339,7/17/2022,Group Stage,Switzerland Women's,Netherlands Women's,1,4,6,2,8,0,0,0,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835340,7/17/2022,Group Stage,Sweden Women's,Portugal Women's,5,0,7,2,9,2,1,3,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835342,7/18/2022,Group Stage,Iceland Women's,France Women's,1,1,6,4,10,2,1,3,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3835341,7/18/2022,Group Stage,Italy Women's,Belgium Women's,0,1,12,1,13,1,0,1,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3844384,7/20/2022,Quarter-finals,England Women's,Spain Women's,2,1,5,8,13,1,2,3,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3844385,7/21/2022,Quarter-finals,Germany Women's,Austria Women's,2,0,7,6,13,1,3,4,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3844386,7/22/2022,Quarter-finals,Sweden Women's,Belgium Women's,1,0,13,2,15,0,2,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3844387,7/23/2022,Quarter-finals,France Women's,Netherlands Women's,1,0,10,5,15,0,3,3,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3845506,7/26/2022,Semi-finals,England Women's,Sweden Women's,4,0,4,6,10,1,1,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3845507,7/27/2022,Semi-finals,Germany Women's,France Women's,2,1,4,3,7,2,2,4,0,0,0,0,0,TRUE
+UEFA Women's Euro,2022,3847567,7/31/2022,Final,England Women's,Germany Women's,2,1,8,7,15,4,3,7,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998837,7/2/2025,Group Stage,Switzerland Women's,Norway Women's,1,2,7,3,10,1,1,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998836,7/2/2025,Group Stage,Iceland Women's,WNT Finland,0,1,5,6,11,1,1,2,1,0,1,1,0,TRUE
+UEFA Women's Euro,2025,3998838,7/3/2025,Group Stage,Belgium Women's,Italy Women's,0,1,4,5,9,1,3,4,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998839,7/3/2025,Group Stage,Spain Women's,Portugal Women's,5,0,10,1,11,1,0,1,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998841,7/4/2025,Group Stage,Denmark Women's,Sweden Women's,0,1,4,8,12,1,0,1,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998840,7/4/2025,Group Stage,Germany Women's,Poland Women's,2,0,7,4,11,0,2,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998842,7/5/2025,Group Stage,Wales W,Netherlands Women's,0,3,4,4,8,1,0,1,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998843,7/5/2025,Group Stage,France Women's,England Women's,2,1,1,6,7,1,1,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998844,7/6/2025,Group Stage,Switzerland Women's,Iceland Women's,2,0,6,1,7,0,3,3,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998845,7/6/2025,Group Stage,Norway Women's,WNT Finland,2,1,6,6,12,0,0,0,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998846,7/7/2025,Group Stage,Portugal Women's,Italy Women's,1,1,4,5,9,1,1,2,1,0,1,1,0,TRUE
+UEFA Women's Euro,2025,3998847,7/7/2025,Group Stage,Spain Women's,Belgium Women's,6,2,11,1,12,1,2,3,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998848,7/8/2025,Group Stage,Poland Women's,Sweden Women's,0,3,2,7,9,1,1,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998849,7/8/2025,Group Stage,Germany Women's,Denmark Women's,2,1,10,3,13,1,1,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998851,7/9/2025,Group Stage,England Women's,Netherlands Women's,4,0,4,5,9,0,1,1,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998850,7/9/2025,Group Stage,France Women's,Wales W,4,1,5,3,8,2,2,4,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998853,7/10/2025,Group Stage,Norway Women's,Iceland Women's,4,3,11,1,12,1,1,2,1,0,1,1,0,TRUE
+UEFA Women's Euro,2025,3998852,7/10/2025,Group Stage,WNT Finland,Switzerland Women's,1,1,4,4,8,1,1,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998855,7/11/2025,Group Stage,Italy Women's,Spain Women's,1,3,5,9,14,0,0,0,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998854,7/11/2025,Group Stage,Portugal Women's,Belgium Women's,1,2,5,3,8,2,2,4,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998857,7/12/2025,Group Stage,Poland Women's,Denmark Women's,3,2,1,5,6,1,1,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998856,7/12/2025,Group Stage,Sweden Women's,Germany Women's,4,1,6,2,8,0,2,2,0,1,1,0,0,TRUE
+UEFA Women's Euro,2025,3998858,7/13/2025,Group Stage,England Women's,Wales W,6,1,6,2,8,0,0,0,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,3998859,7/13/2025,Group Stage,Netherlands Women's,France Women's,2,5,4,5,9,2,0,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,4018354,7/16/2025,Quarter-finals,Norway Women's,Italy Women's,1,2,7,7,14,1,1,2,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,4018355,7/17/2025,Quarter-finals,Sweden Women's,England Women's,2,2,6,6,12,1,2,3,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,4018356,7/18/2025,Quarter-finals,Spain Women's,Switzerland Women's,2,0,6,0,6,1,3,4,0,1,1,0,0,TRUE
+UEFA Women's Euro,2025,4018357,7/19/2025,Quarter-finals,France Women's,Germany Women's,1,1,5,2,7,2,3,5,0,1,1,0,0,TRUE
+UEFA Women's Euro,2025,4020005,7/22/2025,Semi-finals,England Women's,Italy Women's,2,1,10,3,13,2,3,5,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,4020077,7/23/2025,Semi-finals,Germany Women's,Spain Women's,0,1,6,6,12,1,3,4,0,0,0,0,0,TRUE
+UEFA Women's Euro,2025,4020846,7/27/2025,Final,England Women's,Spain Women's,1,1,3,7,10,3,0,3,0,0,0,0,0,TRUE
+Women's World Cup,2019,22921,6/7/2019,Group Stage,France Women's,Korea Republic Women's,4,0,13,1,14,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2019,22926,6/8/2019,Group Stage,Germany Women's,China PR Women's,1,0,8,3,11,1,4,5,0,0,0,0,0,TRUE
+Women's World Cup,2019,22924,6/8/2019,Group Stage,Norway Women's,Nigeria Women's,3,0,5,5,10,0,2,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,22930,6/8/2019,Group Stage,Spain Women's,South Africa Women's,3,1,5,2,7,1,3,4,0,1,1,0,1,TRUE
+Women's World Cup,2019,22936,6/9/2019,Group Stage,England Women's,Scotland W,2,1,9,2,11,0,2,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,22933,6/9/2019,Group Stage,Australia Women's,Italy Women's,1,2,6,3,9,1,3,4,0,0,0,0,0,TRUE
+Women's World Cup,2019,22934,6/9/2019,Group Stage,Brazil Women's,Jamaica Women's,3,0,10,3,13,2,1,3,0,0,0,0,0,TRUE
+Women's World Cup,2019,22940,6/10/2019,Group Stage,Argentina Women's,Japan Women's,0,0,0,5,5,0,3,3,0,0,0,0,0,TRUE
+Women's World Cup,2019,22939,6/10/2019,Group Stage,Canada Women's,Cameroon W,1,0,10,4,14,0,2,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,22943,6/11/2019,Group Stage,United States Women's,Thailand W,13,0,9,0,9,0,1,1,0,0,0,0,0,TRUE
+Women's World Cup,2019,22944,6/11/2019,Group Stage,Chile Women's,Sweden Women's,0,2,0,11,11,2,1,3,0,0,0,0,0,TRUE
+Women's World Cup,2019,22942,6/11/2019,Group Stage,New Zealand Women's,Netherlands Women's,0,1,1,8,9,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2019,22949,6/12/2019,Group Stage,Germany Women's,Spain Women's,1,0,2,7,9,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2019,22948,6/12/2019,Group Stage,France Women's,Norway Women's,2,1,9,5,14,1,1,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,22945,6/12/2019,Group Stage,Nigeria Women's,Korea Republic Women's,2,0,3,6,9,1,2,3,0,0,0,0,0,TRUE
+Women's World Cup,2019,22955,6/13/2019,Group Stage,Australia Women's,Brazil Women's,3,2,4,3,7,0,3,3,0,0,0,0,0,TRUE
+Women's World Cup,2019,22956,6/13/2019,Group Stage,South Africa Women's,China PR Women's,0,1,3,7,10,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2019,22963,6/14/2019,Group Stage,Jamaica Women's,Italy Women's,0,5,4,7,11,2,0,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,22961,6/14/2019,Group Stage,Japan Women's,Scotland W,2,1,6,6,12,1,1,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,22962,6/14/2019,Group Stage,England Women's,Argentina Women's,1,0,7,0,7,1,2,3,0,0,0,0,0,TRUE
+Women's World Cup,2019,22964,6/15/2019,Group Stage,Netherlands Women's,Cameroon W,3,1,0,3,3,0,3,3,0,0,0,0,0,TRUE
+Women's World Cup,2019,22966,6/15/2019,Group Stage,Canada Women's,New Zealand Women's,2,0,8,1,9,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2019,22973,6/16/2019,Group Stage,Sweden Women's,Thailand W,5,1,6,0,6,0,2,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,22974,6/16/2019,Group Stage,United States Women's,Chile Women's,3,0,15,1,16,2,3,5,0,0,0,0,0,TRUE
+Women's World Cup,2019,22983,6/17/2019,Group Stage,China PR Women's,Spain Women's,0,0,0,8,8,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2019,22980,6/17/2019,Group Stage,Nigeria Women's,France Women's,0,1,2,9,11,3,1,4,1,0,1,1,0,TRUE
+Women's World Cup,2019,22981,6/17/2019,Group Stage,Korea Republic Women's,Norway Women's,1,2,4,3,7,2,0,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,22984,6/17/2019,Group Stage,South Africa Women's,Germany Women's,0,4,1,8,9,3,1,4,0,0,0,0,0,TRUE
+Women's World Cup,2019,68312,6/18/2019,Group Stage,Italy Women's,Brazil Women's,0,1,4,7,11,1,2,3,0,0,0,0,0,TRUE
+Women's World Cup,2019,68311,6/18/2019,Group Stage,Jamaica Women's,Australia Women's,1,4,1,8,9,1,1,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,68338,6/19/2019,Group Stage,Scotland W,Argentina Women's,3,3,5,1,6,3,1,4,0,0,0,0,0,TRUE
+Women's World Cup,2019,68337,6/19/2019,Group Stage,Japan Women's,England Women's,0,2,4,6,10,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2019,68346,6/20/2019,Group Stage,Cameroon W,New Zealand Women's,2,1,3,4,7,1,1,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,68343,6/20/2019,Group Stage,Thailand W,Chile Women's,0,2,3,4,7,2,0,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,68344,6/20/2019,Group Stage,Netherlands Women's,Canada Women's,2,1,0,1,1,2,2,4,0,0,0,0,0,TRUE
+Women's World Cup,2019,68345,6/20/2019,Group Stage,Sweden Women's,United States Women's,0,2,1,5,6,1,1,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,68355,6/22/2019,Round of 16,Germany Women's,Nigeria Women's,3,0,13,5,18,2,3,5,0,0,0,0,0,TRUE
+Women's World Cup,2019,68357,6/22/2019,Round of 16,Norway Women's,Australia Women's,1,1,12,5,17,3,0,3,0,1,1,0,0,TRUE
+Women's World Cup,2019,69137,6/23/2019,Round of 16,France Women's,Brazil Women's,2,1,7,4,11,1,4,5,0,0,0,0,0,TRUE
+Women's World Cup,2019,68362,6/23/2019,Round of 16,England Women's,Cameroon W,3,0,4,2,6,0,2,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,69163,6/24/2019,Round of 16,Sweden Women's,Canada Women's,1,0,3,8,11,2,1,3,0,0,0,0,0,TRUE
+Women's World Cup,2019,69161,6/24/2019,Round of 16,Spain Women's,United States Women's,1,2,2,3,5,1,1,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,69188,6/25/2019,Round of 16,Netherlands Women's,Japan Women's,2,1,3,2,5,0,1,1,0,0,0,0,0,TRUE
+Women's World Cup,2019,69191,6/25/2019,Round of 16,Italy Women's,China PR Women's,2,0,0,9,9,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2019,69199,6/27/2019,Quarter-finals,Norway Women's,England Women's,0,3,2,5,7,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2019,69202,6/28/2019,Quarter-finals,France Women's,United States Women's,1,2,7,3,10,2,0,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,69208,6/29/2019,Quarter-finals,Germany Women's,Sweden Women's,1,2,,,,,,,,,,,,FALSE
+Women's World Cup,2019,69205,6/29/2019,Quarter-finals,Italy Women's,Netherlands Women's,0,2,2,2,4,4,0,4,0,0,0,0,0,TRUE
+Women's World Cup,2019,69258,7/2/2019,Semi-finals,England Women's,United States Women's,1,2,2,2,4,1,2,3,1,0,1,1,0,TRUE
+Women's World Cup,2019,69284,7/3/2019,Semi-finals,Netherlands Women's,Sweden Women's,1,0,4,12,16,2,1,3,0,0,0,0,0,TRUE
+Women's World Cup,2019,69301,7/6/2019,3rd Place Final,England Women's,Sweden Women's,1,2,4,2,6,1,1,2,0,0,0,0,0,TRUE
+Women's World Cup,2019,69321,7/7/2019,Final,United States Women's,Netherlands Women's,2,0,8,2,10,1,2,3,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893787,7/20/2023,Group Stage,New Zealand Women's,Norway Women's,1,0,8,2,10,0,1,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893788,7/20/2023,Group Stage,Australia Women's,Republic of Ireland Women's,1,0,6,7,13,0,1,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893790,7/21/2023,Group Stage,Nigeria Women's,Canada Women's,0,0,6,7,13,1,2,3,1,0,1,0,0,TRUE
+Women's World Cup,2023,3893791,7/21/2023,Group Stage,Spain Women's,Costa Rica Women's,3,0,22,1,23,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893789,7/21/2023,Group Stage,Philippines Women's,Switzerland Women's,0,2,0,3,3,1,2,3,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893795,7/22/2023,Group Stage,Denmark Women's,China PR Women's,1,0,6,4,10,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893793,7/22/2023,Group Stage,Zambia W,Japan Women's,0,5,1,6,7,1,0,1,1,0,1,1,0,TRUE
+Women's World Cup,2023,3893794,7/22/2023,Group Stage,England Women's,Haiti Women's,1,0,7,3,10,2,1,3,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893792,7/22/2023,Group Stage,United States Women's,Vietnam Women's,3,0,9,0,9,1,1,2,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893798,7/23/2023,Group Stage,France Women's,Jamaica Women's,0,0,12,2,14,1,2,3,0,1,1,0,1,TRUE
+Women's World Cup,2023,3893796,7/23/2023,Group Stage,Sweden Women's,South Africa Women's,2,1,13,1,14,0,2,2,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893797,7/23/2023,Group Stage,Netherlands Women's,Portugal Women's,1,0,3,1,4,1,2,3,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893799,7/24/2023,Group Stage,Germany Women's,Morocco Women's,6,0,6,2,8,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893800,7/24/2023,Group Stage,Italy Women's,Argentina Women's,1,0,5,2,7,2,4,6,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893801,7/24/2023,Group Stage,Brazil Women's,Panama Women's,4,0,13,1,14,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893802,7/25/2023,Group Stage,Colombia Women's,Korea Republic Women's,2,0,4,3,7,2,2,4,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893804,7/25/2023,Group Stage,Switzerland Women's,Norway Women's,0,0,2,7,9,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893803,7/25/2023,Group Stage,New Zealand Women's,Philippines Women's,0,1,7,0,7,1,1,2,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893805,7/26/2023,Group Stage,Japan Women's,Costa Rica Women's,2,0,9,0,9,0,1,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893806,7/26/2023,Group Stage,Spain Women's,Zambia W,5,0,9,3,12,0,2,2,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893807,7/26/2023,Group Stage,Canada Women's,Republic of Ireland Women's,2,1,3,5,8,2,1,3,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893808,7/27/2023,Group Stage,United States Women's,Netherlands Women's,1,1,11,1,12,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893810,7/27/2023,Group Stage,Portugal Women's,Vietnam Women's,2,0,9,1,10,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893809,7/27/2023,Group Stage,Australia Women's,Nigeria Women's,2,3,15,2,17,1,2,3,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893813,7/28/2023,Group Stage,China PR Women's,Haiti Women's,1,0,4,4,8,0,1,1,1,0,1,0,0,TRUE
+Women's World Cup,2023,3893811,7/28/2023,Group Stage,England Women's,Denmark Women's,1,0,,,,,,,,,,,,FALSE
+Women's World Cup,2023,3893812,7/28/2023,Group Stage,Argentina Women's,South Africa Women's,2,2,4,3,7,1,2,3,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893815,7/29/2023,Group Stage,France Women's,Brazil Women's,2,1,5,3,8,3,1,4,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893816,7/29/2023,Group Stage,Panama Women's,Jamaica Women's,0,1,7,9,16,2,1,3,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893814,7/29/2023,Group Stage,Sweden Women's,Italy Women's,5,0,7,3,10,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893818,7/30/2023,Group Stage,Germany Women's,Colombia Women's,1,2,4,6,10,1,3,4,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893819,7/30/2023,Group Stage,Korea Republic Women's,Morocco Women's,0,1,6,3,9,0,1,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893820,7/30/2023,Group Stage,Norway Women's,Philippines Women's,6,0,8,3,11,1,1,2,0,1,1,0,0,TRUE
+Women's World Cup,2023,3893817,7/30/2023,Group Stage,Switzerland Women's,New Zealand Women's,0,0,4,5,9,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893824,7/31/2023,Group Stage,Republic of Ireland Women's,Nigeria Women's,0,0,2,3,5,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893823,7/31/2023,Group Stage,Costa Rica Women's,Zambia W,1,3,3,7,10,3,2,5,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893821,7/31/2023,Group Stage,Canada Women's,Australia Women's,0,4,5,4,9,0,2,2,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893822,7/31/2023,Group Stage,Japan Women's,Spain Women's,4,0,0,3,3,0,2,2,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893825,8/1/2023,Group Stage,Haiti Women's,Denmark Women's,0,2,7,5,12,0,1,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893827,8/1/2023,Group Stage,Vietnam Women's,Netherlands Women's,0,7,3,9,12,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893826,8/1/2023,Group Stage,Portugal Women's,United States Women's,0,0,1,6,7,3,3,6,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893828,8/1/2023,Group Stage,China PR Women's,England Women's,1,6,3,4,7,0,1,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893832,8/2/2023,Group Stage,Jamaica Women's,Brazil Women's,0,0,0,6,6,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893829,8/2/2023,Group Stage,Panama Women's,France Women's,3,6,0,11,11,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893830,8/2/2023,Group Stage,Argentina Women's,Sweden Women's,0,2,1,4,5,1,1,2,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893831,8/2/2023,Group Stage,South Africa Women's,Italy Women's,3,2,5,5,10,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893834,8/3/2023,Group Stage,Morocco Women's,Colombia Women's,1,0,4,3,7,1,1,2,0,0,0,0,0,TRUE
+Women's World Cup,2023,3893833,8/3/2023,Group Stage,Korea Republic Women's,Germany Women's,1,1,2,2,4,0,1,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3901734,8/5/2023,Round of 16,Japan Women's,Norway Women's,3,1,6,1,7,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2023,3901733,8/5/2023,Round of 16,Switzerland Women's,Spain Women's,1,5,0,11,11,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3901797,8/6/2023,Round of 16,Sweden Women's,United States Women's,0,0,3,9,12,1,1,2,0,0,0,0,0,TRUE
+Women's World Cup,2023,3901796,8/6/2023,Round of 16,Netherlands Women's,South Africa Women's,2,0,6,5,11,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3901736,8/7/2023,Round of 16,Australia Women's,Denmark Women's,2,0,4,2,6,0,1,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3901735,8/7/2023,Round of 16,England Women's,Nigeria Women's,0,0,6,5,11,0,0,0,1,0,1,0,0,TRUE
+Women's World Cup,2023,3901833,8/8/2023,Round of 16,France Women's,Morocco Women's,4,0,0,2,2,0,1,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3901832,8/8/2023,Round of 16,Colombia Women's,Jamaica Women's,1,0,7,3,10,1,2,3,0,0,0,0,0,TRUE
+Women's World Cup,2023,3902240,8/11/2023,Quarter-finals,Spain Women's,Netherlands Women's,2,1,8,2,10,1,1,2,0,0,0,0,0,TRUE
+Women's World Cup,2023,3902239,8/11/2023,Quarter-finals,Japan Women's,Sweden Women's,1,2,4,3,7,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3902968,8/12/2023,Quarter-finals,Australia Women's,France Women's,0,0,8,12,20,1,0,1,0,0,0,0,0,TRUE
+Women's World Cup,2023,3902967,8/12/2023,Quarter-finals,England Women's,Colombia Women's,2,1,5,3,8,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2023,3904628,8/15/2023,Semi-finals,Spain Women's,Sweden Women's,2,1,3,3,6,0,0,0,0,0,0,0,0,TRUE
+Women's World Cup,2023,3904629,8/16/2023,Semi-finals,Australia Women's,England Women's,1,3,6,5,11,0,2,2,0,0,0,0,0,TRUE
+Women's World Cup,2023,3906389,8/19/2023,3rd Place Final,Sweden Women's,Australia Women's,2,0,0,3,3,2,1,3,0,0,0,0,0,TRUE
+Women's World Cup,2023,3906390,8/20/2023,Final,Spain Women's,England Women's,1,0,7,3,10,1,1,2,0,0,0,0,0,TRUE
