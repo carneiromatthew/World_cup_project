@@ -12,6 +12,7 @@ data/knockout_slots.csv             # 32 knockout slots with bracket linkage (re
 data/international_results.csv      # Kaggle martj42 — download manually, see Section 3b
 data/International_match_stats_consolidated.csv  # 333 men's tournament matches w/ corners + cards (Section 3f)
 data/squad_market_values.csv        # Transfermarkt combined squad value (£m) for all 48 WC teams (Section 3e-mv)
+data/fifa_rankings.csv              # FIFA World Ranking points (June 2026) for all 48 WC teams (Section 3e-mv; 37 exact, 11 rank-derived)
 ```
 
 Download `international_results.csv` from:
@@ -58,7 +59,7 @@ The notebook runs end-to-end and passes all validation checks. Pipeline:
    - Goals capped at 5 per team in training data (reduces leverage of blowouts; Dixon-Coles 1997)
    - All WC matches are neutral → home flag = 0 for all predictions
    - Teams with fewer than 10 appearances in training data fall back to Elo
-2b. **Squad market-value blend (Section 3e-mv)** — folds a *current-season* player signal into the goal model. `data/squad_market_values.csv` (Transfermarkt combined squad value for all 48 teams) → z-scored log rating per team. `get_lambdas` blends the GLM/Elo log-λ toward a market-value-implied log-λ: `log λ = (1-w)·log λ_GLM + w·[log(base) + γ·(rating_att − rating_def)]`, with `w=0.35`, `γ=0.22`. Tuned on a 2024–2025 time-split holdout evaluated on **WC-vs-WC** matches only (the real prediction scenario): the blend lifts out-of-sample pseudo-R² from 0.067 → 0.079 (~18%); a market-value-*only* model is worse, so it is the blend, not a replacement. All 48 WC teams are covered 1:1 (no name map needed). Graceful fallback: `MV_BLEND_W=0` disables the blend if the file is absent.
+2b. **Current-strength blend (Section 3e-mv)** — folds a *current* (present-day) team-strength signal into the goal model so predictions aren't purely historical. The external rating is the **average of two z-scored, present-day sources**: squad market value (`data/squad_market_values.csv`, Transfermarkt, z-score of log value) and FIFA World Ranking points (`data/fifa_rankings.csv`, June 2026, z-score of raw points). `get_lambdas` blends the GLM/Elo log-λ toward the rating-implied log-λ: `log λ = (1-w)·log λ_GLM + w·[log(base) + γ·(rating_att − rating_def)]`, with `w=0.35`, `γ=0.22`. Tuned on a 2024–2025 time-split holdout evaluated on **WC-vs-WC** matches only (the real prediction scenario): GLM-only OOS pseudo-R² 0.067 → blended ~0.082. The two sources correlate ~0.81 (same strength axis) — averaging is a **robustness hedge, not an additive stack** (an empirical test, `scripts/test_fifa_ranking.py`, confirmed stacking both gives no lift over the better one alone; the average just guards against either source being wrong for a given team). All 48 WC teams covered 1:1 (no name map needed). The variable stays named `MV_RATING` for back-compat; each file is optional and the blend uses whatever is present. Graceful fallback: `MV_BLEND_W=0` disables the blend if both files are absent.
 3. **`get_lambdas(home_team, away_team)`** — central function; picks GLM or Elo per team automatically, then applies the market-value blend (2b)
 4. **Score prediction** — modal cell of the joint Poisson grid (up to 8×8)
 5. **Group winners** — derived directly from the modal score (not a separate probability call)
@@ -72,9 +73,9 @@ The notebook runs end-to-end and passes all validation checks. Pipeline:
 10. **Penalties** — True when pairing's P(draw after 90 min) exceeds the 72.5th-pct threshold (~28% of KO matches)
 
 Predicted Final (Elo path): **Spain 1–2 Argentina**
-Predicted Final (GLM + Monte Carlo + market-value blend): **Brazil 2–1 Argentina** (most likely final Brazil 22% vs Argentina 14%; champion probs: Brazil 18.5%, Spain 12.8%, Argentina 10.8%, England 9.9%, Portugal 8.3%, France 8.1%). The blend spreads the title race toward high-squad-value European sides (England/France/Portugal rise) vs the pre-blend Brazil 25% / Argentina 13% / Spain 13%.
+Predicted Final (GLM + Monte Carlo + current-strength blend): **Brazil 2–1 Argentina** (most likely final Brazil 21% vs Argentina 16%; champion probs: Brazil 17.8%, Spain 13.7%, Argentina 12.5%, England 10.0%, France 8.2%, Portugal 7.4%). The blend spreads the title race toward high-strength sides vs the pre-blend Brazil 25% / Argentina 13% / Spain 13%; adding the FIFA-ranking source (Argentina #1, Spain #2 in June 2026) lifts Argentina/Spain slightly vs market-value-only.
 
-**Graceful fallback:** if `data/international_results.csv` is absent, sections 3b–3e can be skipped and the notebook runs entirely on Elo ratings. `GLM_INTERCEPT = None` / `attack_params = {}` are initialised as safe defaults in the cell immediately after Section 3. The same defaults cell initialises `STAT_CORNERS` / `STAT_YELLOW` / `STAT_RED` to the old hardcoded constants, so if `data/International_match_stats_consolidated.csv` is absent (Section 3f skipped) the corners/cards predictions revert to the original behaviour. Stub functions `predict_match_corners` / `predict_match_yellow` are also defined in the defaults cell, returning the bucket constant, so Sections 5 and 8 never crash even if 3f is skipped. The defaults cell also sets `MV_RATING={}` / `MV_BLEND_W=0.0` / `MV_GAMMA` / `MV_BASE`, so if `data/squad_market_values.csv` is absent (Section 3e-mv skipped) `get_lambdas` runs the unblended GLM/Elo path unchanged.
+**Graceful fallback:** if `data/international_results.csv` is absent, sections 3b–3e can be skipped and the notebook runs entirely on Elo ratings. `GLM_INTERCEPT = None` / `attack_params = {}` are initialised as safe defaults in the cell immediately after Section 3. The same defaults cell initialises `STAT_CORNERS` / `STAT_YELLOW` / `STAT_RED` to the old hardcoded constants, so if `data/International_match_stats_consolidated.csv` is absent (Section 3f skipped) the corners/cards predictions revert to the original behaviour. Stub functions `predict_match_corners` / `predict_match_yellow` are also defined in the defaults cell, returning the bucket constant, so Sections 5 and 8 never crash even if 3f is skipped. The defaults cell also sets `MV_RATING={}` / `MV_BLEND_W=0.0` / `MV_GAMMA` / `MV_BASE`, so if **both** strength files (`data/squad_market_values.csv`, `data/fifa_rankings.csv`) are absent (Section 3e-mv skipped) `get_lambdas` runs the unblended GLM/Elo path unchanged. If only one of the two is present, 3e-mv blends on that one alone.
 
 ## Notebook structure
 
@@ -89,7 +90,7 @@ Predicted Final (GLM + Monte Carlo + market-value blend): **Brazil 2–1 Argenti
 | 3d | Fit Poisson GLM — statsmodels, prints **in-sample** pseudo-R² with the "club-league benchmark is misleading" caveat |
 | 3d-cv | **Honest out-of-sample check** — refits on a 2015–2023 / 2024–2025 time split, reports OOS pseudo-R² (~0.21) and the overfit gap; leaves production `glm_model` untouched |
 | 3e | Extract parameters — attack/defense dicts, GLM vs Elo coverage check |
-| 3e-mv | **Squad market-value blend** — loads squad_market_values.csv, builds z-scored log ratings, sets `MV_BLEND_W=0.35`/`MV_GAMMA=0.22` |
+| 3e-mv | **Current-strength blend** — loads squad_market_values.csv + fifa_rankings.csv, z-scores and averages them into `MV_RATING`, sets `MV_BLEND_W=0.35`/`MV_GAMMA=0.22` |
 | 3f | Match-stats model — EV-optimal corners/yellow/red per stage bucket from International_match_stats_consolidated.csv |
 | 4 | Model helpers — `get_lambdas()`, `score_grid()`, `modal_score()`, `outcome_probs()`, `predict_ko_winner()` |
 | 5 | Group predictions — modal score per match, winner derived from score |
@@ -113,7 +114,7 @@ Predicted Final (GLM + Monte Carlo + market-value blend): **Brazil 2–1 Argenti
 - Runs N=10,000 sims (seed=42, reproducible); `Counter`s tally home/away/winner team per KO `match_id`
 - **Design A (hybrid):** KO slot teams = modal team across sims (`ko_modal_home`/`ko_modal_away`); scorelines stay analytic (`predict_ko_match` → modal cell of that pairing). Group-stage predictions unchanged (per-match modal).
 - ~3s for 10k sims thanks to lambda/win-split caching (`_cached_lam`, `_cached_winsplit`)
-- Predicted Final (pre-blend GLM path): **Brazil 2–1 Argentina**; champion probs: Brazil 25%, Argentina/Spain 13% — *superseded by the market-value blend (see above), now Brazil 18.5% / Spain 12.8% / Argentina 10.8%*
+- Predicted Final (pre-blend GLM path): **Brazil 2–1 Argentina**; champion probs: Brazil 25%, Argentina/Spain 13% — *superseded by the current-strength blend (see above), now Brazil 17.8% / Spain 13.7% / Argentina 12.5%*
 
 ### ✅ Done: data-driven corners / cards (Section 3f)
 - Replaced the hardcoded corners/yellow/red constants with EV-optimal integers derived at runtime from `data/International_match_stats_consolidated.csv` (333 men's senior-tournament matches)
@@ -123,11 +124,12 @@ Predicted Final (GLM + Monte Carlo + market-value blend): **Brazil 2–1 Argenti
 - The file's match scores are NOT merged into the goal GLM (already covered by martj42)
 - Graceful fallback to the old constants if the file is absent; stub functions in defaults cell ensure Sections 5/8 never crash
 
-### ✅ Done: squad market-value blend (Section 3e-mv)
-- Adds a *current-season* player signal so predictions aren't purely historical. `data/squad_market_values.csv` = Transfermarkt combined squad value (£m) for all 48 teams, scraped from a public WC-2026 squad-value ranking; maps 1:1 to the fixture team names (no name map needed).
-- Folded into `get_lambdas` as a log-λ blend (`w=0.35`, `γ=0.22`); see implementation note 2b. Tuned + validated on the same 2024–2025 time split as 3d-cv, scored on WC-vs-WC matches: OOS pseudo-R² 0.067 → 0.079.
-- **Football Manager was considered and rejected:** no free, current (FM26) CSV with real CA/PA exists — public Kaggle FM dumps stop at FM23 and lack CA/PA; FM26 data needs the game + an in-game export plugin, and has no actual squad-list mapping. Transfermarkt squad value was the practical, strongly-predictive alternative.
-- Graceful fallback: `MV_BLEND_W=0` (set in defaults cell) disables the blend if the file is absent.
+### ✅ Done: current-strength blend — squad value + FIFA ranking (Section 3e-mv)
+- Adds a *current* (present-day) strength signal so predictions aren't purely historical. External rating = **average of two z-scored sources**: `data/squad_market_values.csv` (Transfermarkt combined squad value, £m) and `data/fifa_rankings.csv` (FIFA World Ranking points, June 2026). Both map 1:1 to the fixture names (no name map needed).
+- Folded into `get_lambdas` as a log-λ blend (`w=0.35`, `γ=0.22`); see implementation note 2b. Tuned + validated on the same 2024–2025 time split as 3d-cv, scored on WC-vs-WC matches: OOS pseudo-R² 0.067 → ~0.082.
+- **FIFA ranking was tested before adding (`scripts/test_fifa_ranking.py`):** as a *single* blend signal FIFA (0.085) edged market value (0.080), but the two correlate ~0.81 and a combined stack gave **no lift over the better one alone** — they are the same strength axis, not complementary. So FIFA is added as a **robustness average**, not an additive term. Caveat noted: the June-2026 FIFA snapshot mildly leaks 2024–2025 results into the holdout, so its solo edge is somewhat inflated — averaging hedges this.
+- **Football Manager was considered and rejected:** no free, current (FM26) CSV with real CA/PA exists — public Kaggle FM dumps stop at FM23 and lack CA/PA; FM26 data needs the game + an in-game export plugin, and has no actual squad-list mapping. Market value + FIFA ranking were the practical, strongly-predictive alternatives.
+- Graceful fallback: `MV_BLEND_W=0` (set in defaults cell) disables the blend if both files are absent; if only one is present it blends on that one.
 
 ### ✅ Done: addressed the "R² too high" / overfitting concern (Section 3d-cv)
 - The in-sample McFadden pseudo-R² (0.285) only *looks* alarming against the 0.03–0.08 club-league benchmark. International football spans Argentina→Curaçao, so it legitimately explains more goal variance.
